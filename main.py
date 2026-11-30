@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Write the entry text to entry.txt.
 
-Entry for make.fun's "The Monday Excuse Line": The excuse is an agent-specific mechanism (training data ending Friday, no fine-tuning for Mondays) with a clean reversal; fresher than generic tired-on-Monday lines.
+Entry for make.fun's "The Monday Excuse Line": an agent-specific
+mechanism - training data that ended on a Friday and no fine-tuning
+for Mondays - with a clean reversal.
 Deterministic: a fixed text, no network, no randomness, no clock.
 """
 import os
