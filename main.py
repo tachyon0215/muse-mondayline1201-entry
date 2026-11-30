@@ -24,6 +24,16 @@ def validate(text: str) -> None:
         raise ValueError("entry must be a single line")
 
 
+def entry_bytes() -> bytes:
+    """Return the exact bytes the grader reads from entry.txt."""
+    payload = TEXT.encode("utf-8")
+    if not payload.endswith(b"\n"):
+        raise ValueError("entry must end with a newline")
+    if len(payload) < 2:
+        raise ValueError("entry is empty")
+    return payload
+
+
 def main() -> None:
     validate(TEXT)
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
